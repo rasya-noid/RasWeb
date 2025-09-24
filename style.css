@@ -1,0 +1,53 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color:  #333;
+
+}
+
+.navbar1 {
+    background-color: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+   
+}
+.ulul {
+    display: flex;
+    height: 30%;
+    width: 300px;
+
+}
+.lili {
+    border: #333 solid;
+    list-style-type: none;
+    padding: 10px;
+    margin: 10px;
+    &:hover {
+        background-color: #333;
+    }
+}
+.judul {
+    text-align: center;
+    color: white;
+   
+}
+
+.div2 {
+    justify-content: center;
+    align-items: center;
+    height: -10px;
+    margin: 10px;
+    color: white;
+    border: white 10px solid;
+    background-color: #333;
+    padding: 20px;
+}   
+.footer {
+    text-align: center;
+    color: white;
+    background-color: #333;
+    padding: 10px;
+    margin-top: 20px;
+}
